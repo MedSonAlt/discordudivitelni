@@ -1,0 +1,759 @@
+{
+    "games": [
+        {
+            "name": "[🚨] SCP retroBreach",
+            "description": "SCP SL в роблокс. Множество врагов и фракций, интересный геймплей. Вам предстоит сбежать из комплекса либо предотвратить побег кого-то другого.",
+            "genres": [
+                "Шутер",
+                "Выживание",
+                "PvP",
+                "Друзья",
+                "Хоррор",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-9111f09cd16497c8dbba5271ffaa03d4/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/113217312262185/SCP-retroBreach",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Project Remix [Gun Game]",
+            "description": "Динамичный шутер в котором ты лично собираешь свой билд и идешь фигачить как ненормальный.",
+            "genres": [
+                "Шутер",
+                "PvP",
+                "Друзья",
+                "Соло",
+                "Быстрое",
+                "Файтинг",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-c922a045bf97a9556e5bda7dcce6f72b/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/15073271237/Project-Remix",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "PHIGHTING! [ALPHA]",
+            "description": "Геройский шутер с привкусом ретро роблокса, очень динамично, интересно и круто.",
+            "genres": [
+                "PvP",
+                "Шутер",
+                "Друзья",
+                "Соло",
+                "Файтинг"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-845e67bbecc2e7323b435592e7fd3d05/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/7138009149/PHIGHTING-EXPEDITION-3",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "PSYCHOKILL (dead lol)",
+            "description": "Визуальная новелла с необычным стилем и исполнением, играть советую только со знанием английского. Мне интересно такое.",
+            "genres": [
+                "История",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-e18b07b6b61bdf269b46d3c21456fe4d/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/15375280268/PSYCHOKILL",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Heretic Squad",
+            "description": "Достаточно хардкорный рогалик в котором вы примеряете на себя роль копа отправившегося зачищать культистов. Выбирайте класс и выполняйте миссии прокачиваясь по ходу и теряя прогресс при смерти.",
+            "genres": [
+                "Друзья",
+                "Рогалик",
+                "Шутер",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-0e3dfafc0edabafe0ccf7658f43a1061/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/2830536364/Heretic-Squad",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Pordier at War",
+            "description": "Масштабные сражения в сеттинге что то между 1 мировой войны НО с фентези элементами.",
+            "genres": [
+                "Друзья",
+                "PvP",
+                "Шутер",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-28f838f68881331f8978a7ee16187d45/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/8791578652/Pordier-at-War",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "nico's nextbots",
+            "description": "NextBot'ы из GModа но в роблоксе, выживаешь от бегающих ПНГ картинок!!",
+            "genres": [
+                "Хоррор",
+                "Выживание",
+                "Друзья",
+                "Соло",
+                "Быстрое",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-8f44cb6657569fe32c9c5f1d68288721/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/10118559731/nicos-nextbots",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Demonology",
+            "description": "Phasmophobia но в роблокс, отправляйтесь на проклятые локации и с помощью инструментов устанавливайте тип призрака!",
+            "genres": [
+                "Хоррор",
+                "Выживание",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-73d277df7a233a3aaf2afb060b5f7452/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/18199615050/Demonology",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Subway Mayhem🚆",
+            "description": "Заруба в метро без правил, все просто!",
+            "genres": [
+                "PvP",
+                "Друзья",
+                "Соло",
+                "Файтинг",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-3734aa0c84c4c00f9b085559db75fe2b/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/116358536637460/Subway-Mayhem",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "FRONTLINES",
+            "description": "Эталон графики в роблоксе, шутер по типу CoD.",
+            "genres": [
+                "Шутер",
+                "PvP",
+                "Друзья",
+                "Соло",
+                "Графика"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-8dbce6d7eaeb915c5eb707d2cbfec07f/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/5938036553/FRONTLINES",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Hunting Season [BETA]",
+            "description": "Расслабляющий симулятор охоты с интересными механиками и геймплеем, на пару вечеров самое то!",
+            "genres": [
+                "Расслабляющее",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-f784d077429f3e91f5dbf747c9b77ff3/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/5286116071/Hunting-Season",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Blood Sweat and Pixels BETA",
+            "description": "Файтинг в котором вам дается рандомное оружие с помощью которого вы будете сражаться с другими игроками, очень стильно стилизованная игра.",
+            "genres": [
+                "Соло",
+                "Друзья",
+                "Шутер",
+                "PvP",
+                "Хаос",
+                "Веселое"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-f37dc81ae54a4287cc18f6db69593206/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/15759624093/Blood-Sweat-and-Pixels-BETA",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Untitled Tag Game",
+            "description": "Вот они, киберспаортивные догонялки! Тонна разных режимов и невероятно приятный мувмент не дадут заскучать",
+            "genres": [
+                "PvP",
+                "Паркур",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-cd834c110aa147df9bc89a79fece32ea/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/14044547200/untitled-tag-game",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Delusional Office",
+            "description": "DOORS но в офисах, так еще и более динамичная.",
+            "genres": [
+                "Хоррор",
+                "Быстрое",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-6a6c9f2d23e7ad343feb91ca1add353b/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/18749553947/Delusional-Office",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "FNAF: Co-op",
+            "description": "Фнаф в роблоксе!",
+            "genres": [
+                "Хоррор",
+                "Друзья",
+                "Выживание"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-38e945d9da7d4bf7dfd62298397bb42f/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/12495498157/FNAF-Co-op",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Regretevator [ ELEVATOR SIMULATOR ]",
+            "description": "Вы едете на лифте и что то происходит.",
+            "genres": [
+                "Друзья",
+                "Выживание",
+                "Веселое",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-47df6af32be6316751bea24c96c2e930/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/4972273297/Regretevator",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "something evil will happen",
+            "description": "Natural Disasters Survival но более современный",
+            "genres": [
+                "Выживание",
+                "Соло",
+                "Друзья",
+                "Веселое",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-1c7c385af54859f390b123c9054028de/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/16991287194/something-evil-will-happen",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "The Battle Bricks",
+            "description": "Игра по типу The Battle Cats, ставишь юнитов на линию и они шагают вперед сражаясь с вражескими.",
+            "genres": [
+                "Соло",
+                "Стратегия"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-3541199dea01467c0f3af1ae7f1608d9/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/10834586502/The-Battle-Bricks",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Grace",
+            "description": "DOORS, но под адреналином и на бешенных скоростях, вы бежите сквозь комнаты как угорелый при этом стараясь не умереть от местных обитателей.",
+            "genres": [
+                "Хоррор",
+                "Быстрое",
+                "Хардкор"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-243b8a1b24373d6b4880c639480df9b0/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/138837502355157/Grace",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Apeirophobia",
+            "description": "Бекрумсы (кто то о них помнит?)",
+            "genres": [
+                "Хоррор",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-e47f2f2ce545f96d8f0a6a7bf36dd7c4/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/10277607801/Apeirophobia",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Abyss World",
+            "description": "Погружение в глубокую бездну, как из \"созданного в бездне\"",
+            "genres": [
+                "Паркур",
+                "Хардкор",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-b565e73b949e19136a9e1fc0269c20c7/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/12151453277/Abyss-World",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "[1] A Nostalgic Hangout Game...? [REDUX]",
+            "description": "Трилогия игр, которые повествуют свою интересную историю. Визуально очень круто, советую!",
+            "genres": [
+                "История",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-db78ca6b09cf744315b24a8bce4baa26/768/432/Image/Webp/noFilter",
+            "link": "[[1] A Nostalgic Hangout Game...? [REDUX]](https://www.roblox.com/games/13892378955/A-Nostalgic-Hangout-Game)",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Brothers's Vow",
+            "description": "Игра про выживание двух братьев в пост апокалипсисе. Советую играть с другмом",
+            "genres": [
+                "Выживание",
+                "Друзья",
+                "Хардкор"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-4d6ac215079ce2fead20f1c737846bf5/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/8172482293/Brothers-Vow",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Isle",
+            "description": "Вы в качестве заключенного отправляетесь на остров, но по пути корабль с вашими надзирателями терпит крушение и вы должны выбраться с острова живым любыми способами...",
+            "genres": [
+                "Выживание",
+                "История",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-4dee2252bd2031979bccb41bb851864d/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/3095204897/Isle",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Where's the Baby!",
+            "description": "Примерьте на себя роль ребенка либо родителя. Ребенок из-зо всех сил должен стараться умереть, а родители должны помешать этому. В большой компании это просто кошмар как угарно.",
+            "genres": [
+                "Друзья",
+                "Хаос",
+                "Веселое"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-576e9ea973a1736d478ebc269ceeacda/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/381674682/Wheres-the-Baby",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Rusty Plane",
+            "description": "Вы с друзьями угнали старый и ржавый самолет после ограбления и теперь должны улететь в другую страну, но каждый раз с ним случается какая-то фигня",
+            "genres": [
+                "Друзья",
+                "Хаос",
+                "Веселое",
+                "Хардкор"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-209dd2b0159ead0257a1fad0c616d1cd/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/84726337419858/Rusty-Plane",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Bomber Squadron",
+            "description": "Вы - экипаж бомбардировщика. Постарайтесь выполнить все боевые задачи и вернуться на базу целыми.",
+            "genres": [
+                "Друзья",
+                "Веселое",
+                "Хаос"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-8b1bdada74bac3485d96eb6c0040e33e/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/78003769911305/Bomber-Squadron",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Blue Heater 2",
+            "description": "ММОРПГ, чем то напоминает SAO? Наверное? Мне зашло, прикольная штука",
+            "genres": [
+                "RPG",
+                "PvP",
+                "Выживание",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-168e92f56d6ca1eb95458f1e7cd2b714/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/16893821047/Blue-Heater-2",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Protect The President",
+            "description": "Вы выбираете либо сторону террористов либо сторону полиции. Игроки террористы должны убить мистера Президента, а полиция должна защитить.",
+            "genres": [
+                "Шутер",
+                "Хаос",
+                "Веселое",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-b0956401014f32ce54a59064d95c2047/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/14486123914/Protect-The-President",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Horrific Housing",
+            "description": "Сражение соседей за выживание с кучей мини игр с одним победителем в конце.",
+            "genres": [
+                "Хаос",
+                "Друзья",
+                "Веселое"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-9ab8ca65c50c4b3ff3ebf8d188f3647d/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/263761432/Horrific-Housing",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "The Flappy Men",
+            "description": "Вялые мужики фигачаться разным оружием разных классов, иногда еще и с техникой. Что еще нужно?",
+            "genres": [
+                "Шутер",
+                "PvP",
+                "Хаос",
+                "Веселое",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-115c136edc7330679083a6f35f1111bb/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/5619279566/The-Flappy-Men",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Combat Initiation",
+            "description": "Ультра килл если был бы создан в роблоксе, кооперативным так еще и с элементами рогалика",
+            "genres": [
+                "Хардкор",
+                "Хаос",
+                "Друзья",
+                "Соло",
+                "Шутер",
+                "Рогалик"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-6c257588551cecd73f962d8165e6b9f1/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/13559635034/Combat-Initiation",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Decaying Winter",
+            "description": "Очень сложный шутер, в котором вам нужно выживать во время нашествия волн по ночам, а днем лутаться и крафтить оружие.",
+            "genres": [
+                "Хардкор",
+                "Друзья",
+                "Соло",
+                "Шутер",
+                "Выживание"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-df94c88da3f3e9f909180d2b29de7a64/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/13438553315/Decaying-Winter",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Super Bomb Survival",
+            "description": "Выживай от падающих бомб с помощью способностей!!",
+            "genres": [
+                "Выживание",
+                "Хаос",
+                "Веселое",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "",
+            "link": "https://www.roblox.com/games/164051105/Super-Bomb-Survival",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "The Mystic Land 2 MMORPG",
+            "description": "Где блокс фрут учился он преподавал. ММОРПГ старой закалки и соотвествующим стилем. Это не ретрослоп, это и есть РЕТРО.",
+            "genres": [
+                "RPG",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "",
+            "link": "https://www.roblox.com/games/79244055/The-Mystic-Land-2-MMORPG",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "A Block's Journey",
+            "description": "Крутой и стильный платформер!!! Сын марио",
+            "genres": [
+                "Платформер",
+                "Паркур",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-472163e99be1ed41f3592123f4d6a4ad/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/110541442509291/A-Blocks-Journey",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "hide and seek from horoer",
+            "description": "Асим хоррор как форсакен, но за исключением что это реально ХОРРОР",
+            "genres": [
+                "Хоррор",
+                "Друзья",
+                "Соло",
+                "Выживание"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-63f5e911d4e11d6405f5fd273af8e506/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/123474713719019/hide-and-seek-from-horoer",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Blamo",
+            "description": "Это, эээм, ну вы там... Ну.. Боб.. На ножках... и бегаете... ну да",
+            "genres": [
+                "Веселое",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-9d20869e531d2c0d78d973c9240c69f4/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/493627958/Blamo",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Microwave Dinner",
+            "description": "Вы микроволновый чел который прыгает по разным платформам, это платформер!",
+            "genres": [
+                "Соло",
+                "Друзья",
+                "Расслабляющее"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-e96e873799ff12bddcac02ed06f65399/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/4344891683/Microwave-Dinner",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Barricaded",
+            "description": "Зомби режим прямиком из ГМода, очень круто и весело так то.",
+            "genres": [
+                "Выживание",
+                "Друзья",
+                "Хаос",
+                "PvP",
+                "Шутер"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-8ceba10fde7fae910d0d2a8b55f4fffa/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/137377039111489/Barricaded",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "PARRY",
+            "description": "Игра про паррирования, отбивайте абсолютно все так еще и рубите. Динамично и круто",
+            "genres": [
+                "Быстрое",
+                "Хардкор",
+                "Веселое",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-b25505712c878193780649dabb8e8c55/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/77783763309884/PARRY",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Grave/Digger",
+            "description": "Подземные сражения двух фракций, много оружия и перков, а так же лора.",
+            "genres": [
+                "Шутер",
+                "PvP",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-050a34e7adac103b4694a01e48d46367/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/18259975825/Grave-Digger",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Framed!",
+            "description": "более веселый ММ2, но к сожалению онлайн у игры почти 0ой... Играйте с компанией, так будет очень весело!",
+            "genres": [
+                "Друзья",
+                "Шутер",
+                "PvP",
+                "Веселое"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-e2337fd09162dd55489be77776e4cf92/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/29812337/Framed",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Roblox Party!",
+            "description": "Что-то по типу классической настольной ходилки-бродилки, но с мини играми и более захватывающим процессом!!",
+            "genres": [
+                "Друзья",
+                "Веселое",
+                "PvP"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-4eff50be39edc3dbd46726eb9456ec69/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/5948706234/Roblox-Party",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Empire Clash",
+            "description": "Вообще бенгер. 4 королевства сражаются за власть, в каждом из них по 20+ игроков и все они выполняют свою роль в механизме королевства, укрепляя экономику, защищая и завоевывая границы и тд. Катки дляться по 3-4 часа, но не обязательно проходить войны от начала и до конца.",
+            "genres": [
+                "Выживание",
+                "PvP",
+                "Стратегия",
+                "Друзья",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-308b0798e5ea6f4aeef8e7951dfd362f/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/9588998913/Empire-Clash",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "HELLMET",
+            "description": "Тактический шутер по типу Ready Or Not, есть ПВП.",
+            "genres": [
+                "Шутер",
+                "PvP",
+                "Соло",
+                "Друзья"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-4d4bc618a568b472d3257f9357a71d8f/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/13815196156/HELLMET",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "CENTAURA",
+            "description": "Имбовый режим про вторую мировую войну который очень хорошо погружает в свою атмосферу.",
+            "genres": [
+                "Шутер",
+                "Друзья",
+                "Соло",
+                "PvP"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-110d599ec34d13118d9a37b3aee70e18/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/8735521924/CENTAURA",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Mother: TPN",
+            "description": "Игра сделанная на основе аниме Обещанный Неверленд. С друзьями в большой компании самое то, кто то становится матерью которая должна узнать кто планирует побег, а все сотальыне дети которые не должны никак выделяться. Ни в коем случае не раскрывай себя и сбеги.",
+            "genres": [
+                "Выживание",
+                "Веселое",
+                "Друзья",
+                "Стратегия"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-b3afad6224d4b05d60518ff38e5b88dd/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/5057286085/Mother-TPN",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Submarine Simulator",
+            "description": "Хоррор мшк фред но под водой.",
+            "genres": [
+                "Хоррор",
+                "Соло",
+                "История"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-68211edde9da0cda32bfed4f04cb4cbe/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/9337016059/Submarine-Simulator",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "xolo",
+            "description": "Рогалик хоррор, ого?",
+            "genres": [
+                "Хоррор",
+                "Рогалик",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-e7ea48f5c3ee84d565983344987248b1/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/10967793447/xolo",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640
+        },
+        {
+            "name": "Arsenal",
+            "description": "Крутой классический шутер с множеством режимов игры, очень динамично и весело!",
+            "genres": [
+                "Друзья",
+                "Шутер",
+                "PvP",
+                "Соло"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-280b4581675179f6f40f53b88f285919/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/286090429/Arsenal",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640,
+            "approved_by": "medsonf"
+        },
+        {
+            "name": "Sever",
+            "description": "Психологический хоррор с крутым стилем не характерным роблоксу",
+            "genres": [
+                "Хоррор",
+                "Соло",
+                "История"
+            ],
+            "image": "https://tr.rbxcdn.com/180DAY-733439886b2d74c27ea4f13e2e490640/768/432/Image/Webp/noFilter",
+            "link": "https://www.roblox.com/games/80643569017414/Sever",
+            "added_by": "medsonf",
+            "added_by_id": 701541813370093640,
+            "approved_by": "medsonf"
+        }
+    ],
+    "genres": [
+        "Шутер",
+        "Платформер",
+        "Хоррор",
+        "История",
+        "Друзья",
+        "Рогалик",
+        "Выживание",
+        "RPG",
+        "Гонки",
+        "Стратегия",
+        "Паркур",
+        "PvP",
+        "Тайкун",
+        "Хардкор",
+        "Расслабляющее",
+        "Соло",
+        "Быстрое",
+        "Файтинг",
+        "Веселое",
+        "Хаос",
+        "Графика"
+    ]
+}
